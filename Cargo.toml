@@ -1,11 +1,10 @@
 [package]
 name = "hwif"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
-rust-version = "1.97"
+rust-version = "1.101"
 license = "Apache-2.0"
 description = "Cross-platform pure-Rust hardware and target device telemetry library with normalized common models and native platform extensions"
-homepage = "https://github.com/honsunrise/hwif"
 repository = "https://github.com/honsunrise/hwif"
 keywords = ["hardware", "sysinfo", "telemetry", "smbios", "edid"]
 categories = ["hardware-support", "os"]
@@ -24,7 +23,7 @@ default = []
 nsh = ["dep:nsh-core"]
 
 [dependencies]
-nsh-core = { version = "0.11.1", default-features = false, optional = true }
+nsh-core = { version = "0.12.0", default-features = false, optional = true }
 serde = { version = "1", features = ["derive"] }
 
 [target.'cfg(unix)'.dependencies]
